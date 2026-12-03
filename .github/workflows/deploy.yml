@@ -18,12 +18,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
+      - name: Build the map from the vault
+        run: python3 .site/build.py .
+      - uses: actions/upload-pages-artifact@v3
         with:
-          fetch-depth: 0 # full history, for page dates
-      - uses: quartz-community/action@v1
-        with:
-          directory: .
+          path: public
 
   deploy:
     needs: build
@@ -33,4 +33,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@v4

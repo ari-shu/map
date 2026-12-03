@@ -1,0 +1,123 @@
+:root {
+  --surface: #fafafa;
+  --panel: rgba(255, 255, 255, 0.92);
+  --ink: #1a1a1a;
+  --ink-2: #4c5560;
+  --ink-3: #8a9099;
+  --line: #d9dde2;
+  --navy: #002147;
+  --section: #8a9099;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--surface); color: var(--ink); font-family: var(--sans); }
+#map { position: fixed; inset: 0; }
+#map svg { width: 100%; height: 100%; display: block; cursor: grab; }
+#map svg:active { cursor: grabbing; }
+
+.panel {
+  position: fixed; z-index: 5;
+  background: var(--panel);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+/* Intro */
+.intro { top: 16px; left: 16px; max-width: 380px; padding: 14px 16px; }
+.intro h1 { margin: 0 0 6px; font: 400 1.5rem/1.2 var(--serif); }
+.intro h1 a { color: var(--navy); text-decoration: none; }
+.intro p { margin: 0; font-size: 0.86rem; line-height: 1.5; color: var(--ink-2); }
+.intro .hint { margin-top: 8px; font-size: 0.76rem; color: var(--ink-3); }
+
+/* Search */
+.search { top: 16px; right: 16px; width: 260px; padding: 6px; }
+.search input { width: 100%; border: 0; background: transparent; font: inherit; font-size: 0.9rem; padding: 6px 8px; outline: none; color: var(--ink); }
+#results { list-style: none; margin: 0; padding: 0; max-height: 50vh; overflow: auto; }
+#results li { padding: 7px 8px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; display: flex; gap: 8px; align-items: baseline; }
+#results li:hover, #results li.active { background: #eef1f5; }
+#results li small { color: var(--ink-3); margin-left: auto; white-space: nowrap; }
+
+/* Legend */
+.legend { left: 16px; bottom: 16px; padding: 10px 12px; max-width: 300px; }
+.legend-toggle { all: unset; cursor: pointer; font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+#legend-themes { list-style: none; margin: 6px 0 8px; padding: 0; }
+#legend-themes li { display: flex; align-items: center; gap: 8px; padding: 3px 6px; margin: 0 -6px; border-radius: 6px; cursor: pointer; font-size: 0.84rem; color: var(--ink); }
+#legend-themes li:hover { background: #eef1f5; }
+#legend-themes li.on { background: #e6ebf2; font-weight: 600; }
+#legend-themes li.off { color: var(--ink-3); }
+.dot { width: 11px; height: 11px; border-radius: 50%; flex: none; }
+.key { display: flex; gap: 12px; flex-wrap: wrap; font-size: 0.76rem; color: var(--ink-2); border-top: 1px solid var(--line); padding-top: 8px; }
+.key span { display: inline-flex; align-items: center; gap: 5px; }
+.key i { display: inline-block; border-radius: 50%; }
+.k-work { width: 10px; height: 10px; background: var(--ink-2); }
+.k-reading { width: 8px; height: 8px; border: 2px solid var(--ink-2); background: #fff; }
+.k-section { width: 10px; height: 10px; background: var(--section); outline: 2px solid #fff; outline-offset: -4px; }
+.legend.collapsed #legend-body { display: none; }
+
+/* Zoom */
+.zoom { right: 16px; bottom: 16px; display: flex; flex-direction: column; overflow: hidden; }
+.zoom button { all: unset; width: 34px; height: 32px; text-align: center; cursor: pointer; font-size: 1.05rem; color: var(--ink-2); }
+.zoom button + button { border-top: 1px solid var(--line); }
+.zoom button:hover { background: #eef1f5; }
+
+/* Map marks */
+.link { stroke: #cfd4da; stroke-width: 1px; stroke-opacity: 0.7; }
+.link.hi { stroke: #6b7682; stroke-opacity: 0.9; stroke-width: 1.4px; }
+.node { cursor: pointer; }
+.node circle { stroke: var(--surface); stroke-width: 2px; }
+.node.reading circle { fill: #fff; stroke-width: 2px; }
+.node text { font-size: 11px; fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3.5px; stroke-linejoin: round; pointer-events: none; }
+.node.theme text { font: 700 14px var(--serif); }
+.node.category text { font-size: 11.5px; font-weight: 600; fill: var(--ink-2); }
+.node .label { opacity: 0; transition: opacity 0.15s; }
+.node .label.show { opacity: 1; }
+.dim { opacity: 0.12; }
+.node, .link { transition: opacity 0.2s; }
+
+/* Tooltip */
+#tooltip { position: fixed; z-index: 8; pointer-events: none; max-width: 300px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12); }
+#tooltip .t-kicker { font-size: 0.72rem; color: var(--ink-3); display: flex; align-items: center; gap: 6px; margin-bottom: 3px; }
+#tooltip .t-title { font: 600 0.95rem/1.3 var(--serif); color: var(--ink); }
+#tooltip .t-sum { margin-top: 5px; font-size: 0.8rem; line-height: 1.45; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+#tooltip img { width: 100%; max-height: 120px; object-fit: cover; border-radius: 6px; margin-bottom: 6px; display: block; }
+
+/* Modal */
+#modal-backdrop { position: fixed; inset: 0; z-index: 10; background: rgba(250, 250, 250, 0.55); backdrop-filter: blur(3px); display: flex; align-items: center; justify-content: center; padding: 24px; }
+#modal-backdrop[hidden] { display: none; }
+#modal { position: relative; width: min(620px, 100%); max-height: min(80vh, 760px); display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 18px 60px rgba(0, 0, 0, 0.18); overflow: hidden; }
+.modal-bar { height: 5px; flex: none; background: var(--section); }
+.modal-close { all: unset; position: absolute; top: 12px; right: 14px; width: 30px; height: 30px; text-align: center; line-height: 30px; font-size: 1.4rem; color: var(--ink-3); cursor: pointer; border-radius: 50%; }
+.modal-close:hover { background: #eef1f5; color: var(--ink); }
+.modal-scroll { overflow: auto; padding: 20px 28px 8px; }
+.kicker { margin: 0 0 4px; font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-3); }
+#modal-title { margin: 0 32px 12px 0; font: 400 1.6rem/1.25 var(--serif); color: var(--ink); }
+#modal-body { font-size: 0.95rem; line-height: 1.65; color: var(--ink-2); }
+#modal-body p { margin: 0 0 0.8em; }
+#modal-body strong { color: var(--ink); }
+#modal-body h3, #modal-body h4 { font: 600 1rem var(--serif); color: var(--ink); margin: 1.1em 0 0.4em; }
+#modal-body ul { margin: 0 0 0.8em; padding-left: 1.2em; }
+#modal-body img { max-width: 100%; max-height: 320px; border-radius: 8px; display: block; margin: 4px 0 12px; }
+#modal-body a, #modal-source { color: var(--navy); }
+#modal-source { display: inline-block; margin: 4px 0 12px; font-weight: 600; font-size: 0.92rem; text-decoration: none; border: 1px solid var(--line); padding: 7px 12px; border-radius: 8px; }
+#modal-source:hover { background: #f2f5f9; }
+#modal-footer { border-top: 1px solid var(--line); padding: 12px 28px 16px; background: #fcfcfd; flex: none; max-height: 34vh; overflow: auto; }
+#modal-footer h5 { margin: 6px 0 6px; font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+.chip { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; max-width: 100%; }
+.chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chip:hover { border-color: var(--ink-3); background: #f6f8fa; }
+.chip .ring { width: 7px; height: 7px; border-radius: 50%; border: 2px solid; background: #fff; flex: none; }
+.spot { all: unset; cursor: pointer; font-size: 0.82rem; color: var(--navy); font-weight: 600; margin-top: 4px; display: inline-block; }
+
+@media (max-width: 720px) {
+  .intro { right: 16px; max-width: none; padding: 10px 12px; }
+  .intro p#intro-text { display: none; }
+  .search { top: auto; bottom: 16px; right: 64px; left: auto; width: calc(100% - 96px - 0px); max-width: 260px; }
+  .legend { bottom: 64px; }
+  .legend.collapsed { padding: 8px 10px; }
+  .modal-scroll { padding: 18px 18px 6px; }
+  #modal-footer { padding: 10px 18px 14px; }
+}
+#modal-source[hidden], #modal-footer[hidden] { display: none; }
