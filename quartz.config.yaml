@@ -74,6 +74,18 @@ plugins:
   # The map lives under ari-shu.github.io, so it needs no CNAME file.
   - source: "@quartz-community/cname"
     enabled: false
+  # Simpler page layout: no table of contents, breadcrumbs, dates,
+  # reading time, file menu or reader-mode button.
+  - source: "@quartz-community/table-of-contents"
+    enabled: false
+  - source: "@quartz-community/breadcrumbs"
+    enabled: false
+  - source: "@quartz-community/content-meta"
+    enabled: false
+  - source: "@quartz-community/explorer"
+    enabled: false
+  - source: "@quartz-community/reader-mode"
+    enabled: false
   # No tag pages: themes are linked pages instead, which keeps the graph tidy.
   - source: "@quartz-community/tag-page"
     enabled: false
