@@ -1,0 +1,11 @@
+@use "./variables.scss" as *;
+
+// Keep photos a sensible size on talk and fellowship pages.
+article img {
+  max-height: 440px;
+  width: auto;
+  max-width: 100%;
+  display: block;
+  margin: 1rem 0;
+  border-radius: 6px;
+}

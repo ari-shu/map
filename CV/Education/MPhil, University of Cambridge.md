@@ -1,0 +1,12 @@
+---
+title: MPhil, University of Cambridge
+publish: true
+type: Degree
+tags:
+  - education
+---
+
+MPhil in Ethics of AI, Data and Algorithms, with Distinction, at the Leverhulme Centre for the Future of Intelligence.
+
+**Thesis:** [[AI Tutors and the Social Conditions of Growth]]
+**See also:** [[University of Cambridge]] · [[Positions and education]]
