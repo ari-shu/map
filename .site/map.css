@@ -37,3 +37,4 @@ a { color: #a882ff; }
 .scene-tooltip span { color: #9a9a9a; }
 #links .tags { margin-top: 6px; color: #6f6f6f; }
 #body img[width] { display: inline-block; height: auto; margin: 0 6px 8px 0; vertical-align: top; }
+.embed .name, .embed .hint { display: none; }

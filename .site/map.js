@@ -44,6 +44,12 @@
   // Movement: the view always turns around the centre of the map.
   // Drag or two-finger swipe turns it, pinch (or ctrl + scroll) zooms, nothing slides sideways.
   const controls = graph.controls();
+  // Shown inside another page (the preview on the main site): no text, slow spin.
+  if (window.self !== window.top) {
+    document.body.classList.add("embed");
+    controls.autoRotate = true;
+    controls.autoRotateSpeed = 0.8;
+  }
   controls.enablePan = false;
   controls.rotateSpeed = 0.6;
   el.addEventListener("wheel", (e) => {
