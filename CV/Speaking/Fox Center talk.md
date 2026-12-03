@@ -9,6 +9,5 @@ tags:
 Invited talk at the Fox Center for Humanistic Inquiry.
 
 **When and where:** 2025, Atlanta, GA
-**Related:** [[Agency and Automaticity]] · [[Fox Center for Humanistic Inquiry]]
 
 %%Add a sentence or two on what you talked about.%%

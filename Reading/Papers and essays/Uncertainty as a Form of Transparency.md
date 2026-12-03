@@ -10,6 +10,4 @@ tags:
 
 *Conference paper* · [Open it](https://doi.org/10.1145/3461702.3462571)
 
-**Related:** [[Effective Human Oversight of AI-Based Systems]]
-
-%%Why this matters to me: a few sentences in your own words. Link the projects it shaped. Link to the original instead of pasting its text.%%
+%%Why this matters to me, in my own words. Link [[other entries]] as I mention them: each link becomes a line on the map.%%

@@ -9,6 +9,4 @@ tags:
 
 *Journal article* · [Open it](https://doi.org/10.1007/s11023-024-09701-0)
 
-**Related:** [[Human-in-the-loop tutoring measurement]]
-
-%%Why this matters to me: a few sentences in your own words. Link the projects it shaped. Link to the original instead of pasting its text.%%
+%%Why this matters to me, in my own words. Link [[other entries]] as I mention them: each link becomes a line on the map.%%

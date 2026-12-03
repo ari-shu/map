@@ -11,6 +11,5 @@ tags:
 Invited talk at the ELLIS Human-Centric Machine Learning Workshop.
 
 **When and where:** May 2026, Alicante, Spain
-**Related:** [[Alignment After the Lab]]
 
 %%Add a sentence or two on what you talked about.%%

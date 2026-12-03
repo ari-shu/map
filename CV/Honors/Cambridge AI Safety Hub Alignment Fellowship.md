@@ -8,4 +8,3 @@ tags:
 
 2026 Cambridge AI Safety Hub Alignment Fellowship.
 
-**Related:** [[What failure looks like]] · [[University of Cambridge]]

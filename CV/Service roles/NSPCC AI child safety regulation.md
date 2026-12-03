@@ -8,4 +8,3 @@ tags:
 
 Contributor, 2026.
 
-**Related:** [[Education as an AI safety area]]

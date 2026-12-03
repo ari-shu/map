@@ -9,6 +9,4 @@ tags:
 
 *Report* · [Open it](https://economics.mit.edu/sites/default/files/2026-03/Building%20Pro-Worker%20Artificial%20Intelligence.pdf)
 
-**Related:** [[Pro-Human Orchestration]]
-
-%%Why this matters to me: a few sentences in your own words. Link the projects it shaped. Link to the original instead of pasting its text.%%
+%%Why this matters to me, in my own words. Link [[other entries]] as I mention them: each link becomes a line on the map.%%

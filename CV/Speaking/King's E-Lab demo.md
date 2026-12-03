@@ -9,6 +9,5 @@ type: Talk
 Presenting a demo for King's E-Lab.
 
 **When and where:** September 2026, Cambridge, UK
-**Related:** [[University of Cambridge]]
 
 %%Add a sentence or two on what you talked about.%%

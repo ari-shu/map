@@ -12,6 +12,6 @@ On how psychologists operationalize implicit bias, and the limits of drawing con
 **Authors:** **Ariella Shulman**
 **Status:** Undergraduate thesis, Emory University, 2025. Awarded Highest Honors.
 **Link:** [Read it](https://etd.library.emory.edu/concern/etds/vq27zq03g)
-**Context:** [[Fox Center for Humanistic Inquiry]] · [[BA, Emory University]] · [[John Dewey]] · [[Implicit-association test]]
+**Context:** [[Fox Center for Humanistic Inquiry]] · [[BA, Emory University]]
 
 %%Add a two or three sentence summary in your own words. Text between double percent signs never appears on the site.%%

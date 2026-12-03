@@ -11,6 +11,4 @@ The *Science* paper introducing the Habermas Machine.
 
 *Journal article* · [Open it](https://doi.org/10.1126/science.adq2852)
 
-**Related:** [[Habermas Machine at Windsor]]
-
-%%Why this matters to me: a few sentences in your own words. Link the projects it shaped. Link to the original instead of pasting its text.%%
+%%Why this matters to me, in my own words. Link [[other entries]] as I mention them: each link becomes a line on the map.%%

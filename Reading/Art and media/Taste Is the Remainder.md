@@ -7,6 +7,4 @@ source: https://openreview.net/forum?id=BhrnJKqZ1I
 
 *Paper* · [Open it](https://openreview.net/forum?id=BhrnJKqZ1I)
 
-**Related:** 
-
-%%Why this matters to me: a few sentences in your own words. Link the projects it shaped. Link to the original instead of pasting its text.%%
+%%Why this matters to me, in my own words. Link [[other entries]] as I mention them: each link becomes a line on the map.%%

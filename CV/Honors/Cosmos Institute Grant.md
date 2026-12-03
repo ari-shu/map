@@ -8,4 +8,3 @@ tags:
 
 2026 Cosmos Institute Grant, AI for Human Autonomy (£5,000).
 
-**Related:** [[University of Cambridge]]

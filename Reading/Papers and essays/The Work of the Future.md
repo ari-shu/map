@@ -9,6 +9,4 @@ tags:
 
 *Book* · [Open it](https://direct.mit.edu/books/book/5246/The-Work-of-the-FutureBuilding-Better-Jobs-in-an)
 
-**Related:** [[Building Pro-Worker Artificial Intelligence]]
-
-%%Why this matters to me: a few sentences in your own words. Link the projects it shaped. Link to the original instead of pasting its text.%%
+%%Why this matters to me, in my own words. Link [[other entries]] as I mention them: each link becomes a line on the map.%%
