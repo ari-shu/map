@@ -181,7 +181,8 @@ def main():
     edges = set()
     out_nodes = []
     for n in nodes:
-        targets = [t.strip() for t in link_re.findall(n["body"]) if t.strip() in ids and t.strip() != n["name"]]
+        visible = re.sub(r"%%.*?%%", "", n["body"], flags=re.S)  # links inside private comments do not count
+        targets = [t.strip() for t in link_re.findall(visible) if t.strip() in ids and t.strip() != n["name"]]
         for t in targets:
             edges.add(tuple(sorted((ids[n["name"]], ids[t]))))
         kind = kind_of(n["rel"])
