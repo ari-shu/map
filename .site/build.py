@@ -200,6 +200,7 @@ def main():
             "theme": theme,
             "themes": themes_linked if kind != "theme" else [n["name"]],
             "source": meta.get("source") or "",
+            "tags": meta.get("tags") if isinstance(meta.get("tags"), list) else ([meta["tags"]] if meta.get("tags") else []),
             "summary": plain(n["body"])[:220],
             "html": render(n["body"], ids),
             "image": img.group(1).strip() if img else "",

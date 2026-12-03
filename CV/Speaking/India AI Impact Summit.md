@@ -9,6 +9,6 @@ type: Talk
 UK Delegate with the British High Commission. I organized a stakeholder dialogue at the summit.
 
 **When and where:** February 2026, Delhi, India
-**Related:** [[Talks]] · [[Reflections from Delhi]] · [[Service]]
+**Related:** [[Reflections from Delhi]]
 
 %%Add a sentence or two on what you talked about.%%

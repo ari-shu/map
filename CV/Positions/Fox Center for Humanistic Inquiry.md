@@ -11,4 +11,4 @@ type: Fellowship
 - Thesis: [[Agency and Automaticity]], awarded Highest Honors
 - Talk: [[Fox Center talk|Notions of Agency in the Psychological Treatment of Implicit Bias]]
 
-**See also:** [[BA, Emory University]] · [[Awards]]
+**See also:** [[BA, Emory University]]

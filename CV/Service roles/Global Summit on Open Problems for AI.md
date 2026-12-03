@@ -6,4 +6,3 @@ type: Service
 
 Student Ambassador, 2026.
 
-**See also:** [[Service]]

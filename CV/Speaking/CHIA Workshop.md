@@ -7,6 +7,6 @@ type: Talk
 Invited talk at the Centre for Human-Inspired AI (CHIA) Workshop.
 
 **When and where:** 2026, Cambridge, UK
-**Related:** [[Talks]] · [[University of Cambridge]]
+**Related:** [[University of Cambridge]]
 
 %%Add a sentence or two on what you talked about.%%

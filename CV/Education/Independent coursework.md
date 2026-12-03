@@ -2,6 +2,8 @@
 title: "Independent coursework"
 publish: true
 type: Coursework
+tags:
+  - measurement
 ---
 
 - AI Measurement Science (Stanford CS 321M); see [[AI Measurement Science|the textbook]]
@@ -14,4 +16,3 @@ type: Coursework
 - **Quantitative:** R, Python (pandas, SciPy, NumPy), SQL, Excel
 - **Qualitative:** thematic coding (manual and LLM-assisted), [[Inter-rater reliability|inter-rater reliability]], [[Construct validity|construct validity]] (convergent, discriminant)
 
-**Themes:** [[Measurement and method]]

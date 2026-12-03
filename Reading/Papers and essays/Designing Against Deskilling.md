@@ -3,10 +3,12 @@ title: "Designing Against Deskilling: Metacognitive Feedback Reduces Cognitive O
 publish: true
 type: Preprint
 source: https://arxiv.org/abs/2609.20143
+tags:
+  - human-judgment
 ---
 
 *Preprint* · [Open it](https://arxiv.org/abs/2609.20143)
 
-**Related:** [[Human judgment and oversight]] · [[Habitus]] · [[SecondThought]]
+**Related:** [[Habitus]] · [[SecondThought]]
 
 %%Why this matters to me: a few sentences in your own words. Link the projects it shaped. Link to the original instead of pasting its text.%%

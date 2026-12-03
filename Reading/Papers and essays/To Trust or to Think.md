@@ -3,10 +3,12 @@ title: "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overrelianc
 publish: true
 type: Paper
 source: https://arxiv.org/abs/2102.09692
+tags:
+  - human-judgment
 ---
 
 *Paper* · [Open it](https://arxiv.org/abs/2102.09692)
 
-**Related:** [[Human judgment and oversight]]
+**Related:** [[Designing Against Deskilling]]
 
 %%Why this matters to me: a few sentences in your own words. Link the projects it shaped. Link to the original instead of pasting its text.%%

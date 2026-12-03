@@ -47,12 +47,12 @@
     document.getElementById("title").textContent = n.title;
     let body = n.html;
     if (n.kind === "theme" || n.kind === "category") { const c = body.search(/<h\d|<ul/); if (c >= 0) body = body.slice(0, c); }
-    if (n.source) body += `<p><a href="${esc(n.source)}" target="_blank" rel="noopener">${esc(n.source.replace(/^https?:\/\/(www\.)?/, "").split("/")[0])} ↗</a></p>`;
     document.getElementById("body").innerHTML = body;
     const near = [...nbrs.get(id)].map((x) => byId.get(x)).sort((a, b) => (b.kind === "theme") - (a.kind === "theme"));
-    document.getElementById("links").innerHTML = near.length
-      ? "Links: " + near.map((m) => `<a data-id="${m.id}">${esc(m.title)}</a>`).join(", ")
-      : "";
+    const tags = (n.tags || []).map((t) => "#" + esc(t)).join(" ");
+    document.getElementById("links").innerHTML =
+      (near.length ? "Links: " + near.map((m) => `<a data-id="${m.id}">${esc(m.title)}</a>`).join(", ") : "") +
+      (tags ? `<div class="tags">${tags}</div>` : "");
     pop.hidden = false;
     document.getElementById("card").scrollTop = 0;
     history.replaceState(null, "", "#" + id);

@@ -6,4 +6,4 @@ type: Exchange
 
 Global Exchange Programme, University of Amsterdam. February to June 2024.
 
-**See also:** [[BA, Emory University]] · [[Positions and education]]
+**See also:** [[BA, Emory University]]

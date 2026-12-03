@@ -3,10 +3,12 @@ title: "Effective Human Oversight of AI-Based Systems: A Signal Detection Perspe
 publish: true
 type: Journal article
 source: https://doi.org/10.1007/s11023-024-09701-0
+tags:
+  - human-judgment
 ---
 
 *Journal article* · [Open it](https://doi.org/10.1007/s11023-024-09701-0)
 
-**Related:** [[Human judgment and oversight]]
+**Related:** [[Human-in-the-loop tutoring measurement]]
 
 %%Why this matters to me: a few sentences in your own words. Link the projects it shaped. Link to the original instead of pasting its text.%%

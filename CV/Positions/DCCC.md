@@ -6,4 +6,4 @@ type: Position
 
 **Intern**, NY-11 Field Program, Democratic Congressional Campaign Committee. May to August 2022.
 
-**See also:** [[Public service]]
+**Related:** [[The Legal Aid Society]]

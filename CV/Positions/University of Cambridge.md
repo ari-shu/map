@@ -21,4 +21,4 @@ I research human-AI interaction with mixed-methods human-subjects experiments, a
 ## Deliberation
 - [[Habermas Machine at Windsor]]
 
-**See also:** [[Positions and education]] · [[MPhil, University of Cambridge]] · [[CHIA Workshop]]
+**See also:** [[MPhil, University of Cambridge]] · [[CHIA Workshop]]
