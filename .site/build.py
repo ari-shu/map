@@ -235,8 +235,18 @@ def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
     os.makedirs(os.path.join(OUT, "assets"))
-    for f in ("index.html", "map.js", "map.css", "favicon.png"):
+    for f in ("map.js", "map.css", "favicon.png"):
         shutil.copy(os.path.join(SITE, f), os.path.join(OUT, f))
+    # Version the script and stylesheet so browsers never mix old and new files.
+    import hashlib
+    with open(os.path.join(SITE, "index.html"), encoding="utf-8") as fh:
+        page = fh.read()
+    for f in ("map.js", "map.css"):
+        with open(os.path.join(SITE, f), "rb") as fh:
+            v = hashlib.sha1(fh.read()).hexdigest()[:8]
+        page = page.replace(f'"{f}"', f'"{f}?v={v}"')
+    with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as fh:
+        fh.write(page)
     for n in out_nodes:
         for name in re.findall(r'src="assets/([^"]+)"', n["html"]):
             src = os.path.join(ROOT, "assets", html.unescape(name))
