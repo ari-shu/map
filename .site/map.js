@@ -10,10 +10,11 @@
   const lid = (x) => (typeof x === "object" ? x.id : x);
 
   const el = document.getElementById("map");
-  const graph = ForceGraph3D()(el)
+  const graph = ForceGraph3D({ controlType: "orbit" })(el)
     .graphData({ nodes: data.nodes.map((n) => ({ ...n })), links: data.links.map((l) => ({ ...l })) })
     .backgroundColor("#1e1e1e")
     .showNavInfo(false)
+    .enableNodeDrag(false)
     .nodeRelSize(3.5)
     .nodeVal((d) => 1 + nbrs.get(d.id).size * 0.7)
     .nodeResolution(14)
@@ -40,6 +41,28 @@
   setTimeout(fit, 2500);
   addEventListener("resize", () => graph.width(innerWidth).height(innerHeight));
 
+  // Movement: the view always turns around the centre of the map.
+  // Drag or two-finger swipe turns it, pinch (or ctrl + scroll) zooms, nothing slides sideways.
+  const controls = graph.controls();
+  controls.enablePan = false;
+  controls.rotateSpeed = 0.6;
+  el.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    const cam = graph.camera(), t = controls.target;
+    let x = cam.position.x - t.x, y = cam.position.y - t.y, z = cam.position.z - t.z;
+    let r = Math.hypot(x, y, z), theta = Math.atan2(x, z), phi = Math.acos(Math.max(-1, Math.min(1, y / r)));
+    if (e.ctrlKey) {
+      r = Math.max(40, Math.min(4000, r * Math.exp(e.deltaY * 0.01)));
+    } else {
+      theta -= e.deltaX * 0.004;
+      phi = Math.max(0.15, Math.min(Math.PI - 0.15, phi - e.deltaY * 0.004));
+    }
+    cam.position.set(t.x + r * Math.sin(phi) * Math.sin(theta), t.y + r * Math.cos(phi), t.z + r * Math.sin(phi) * Math.cos(theta));
+    cam.lookAt(t);
+    controls.update();
+  }, { capture: true, passive: false });
+
   const pop = document.getElementById("pop");
   function open(id) {
     const n = byId.get(id);
@@ -56,11 +79,6 @@
     pop.hidden = false;
     document.getElementById("card").scrollTop = 0;
     history.replaceState(null, "", "#" + id);
-    const node = graph.graphData().nodes.find((x) => x.id === id);
-    if (node && node.x !== undefined) {
-      const d = 220, len = Math.hypot(node.x, node.y, node.z) || 1, f = 1 + d / len;
-      graph.cameraPosition({ x: node.x * f, y: node.y * f, z: node.z * f }, node, 900);
-    }
   }
   function close() { pop.hidden = true; history.replaceState(null, "", location.pathname); }
   pop.addEventListener("click", (e) => {
