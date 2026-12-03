@@ -1,6 +1,6 @@
 """Build the research map from the Obsidian vault.
 
-Reads every note with `publish: true`, turns wikilinks into map connections,
+Reads every note except those marked `publish: false`, turns wikilinks into map connections,
 renders each note's text to HTML, and writes a static site to ./public.
 Standard library only, so it runs anywhere Python 3 does.
 """
@@ -163,7 +163,8 @@ def main():
             rel = os.path.relpath(path, ROOT)
             with open(path, encoding="utf-8") as fh:
                 meta, body = parse_frontmatter(fh.read())
-            if str(meta.get("publish", "")).lower() != "true":
+            # Every note is on the map unless it says publish: false.
+            if str(meta.get("publish", "")).lower() == "false":
                 continue
             notes.append({"name": f[:-3], "rel": rel, "meta": meta, "body": body})
 

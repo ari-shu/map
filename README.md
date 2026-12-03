@@ -5,7 +5,7 @@ Source for [ari-shu.github.io/map](https://ari-shu.github.io/map): an interactiv
 ## How it works
 
 - Open this folder as a vault in Obsidian and edit notes as usual.
-- A note appears on the map only when its frontmatter says `publish: true`. Notes with `publish: false` stay off the map, but they are still visible in this public repository.
+- Every note appears on the map unless its frontmatter says `publish: false`. Hidden notes are still visible in this public repository.
 - Anything in `private/` is never published and never uploaded.
 - Text between `%%` signs is a private comment: visible in Obsidian, hidden on the map.
 - **Links make the map.** Every `[[wikilink]]` between published notes becomes a line on the map.
