@@ -76,12 +76,25 @@
   function showHits() {
     hits.innerHTML = list.slice(0, 10).map((n, i) => `<li data-id="${n.id}" class="${i === sel ? "on" : ""}">${esc(n.title)}</li>`).join("");
   }
+  const clear = document.getElementById("clear");
+  // Each word you type must match the start of a word in the note, so "mit" finds "MIT" but not "summit".
+  const words = (t) => t.trim().split(/\s+/).filter(Boolean)
+    .map((w) => new RegExp("(^|[^\\p{L}\\p{N}])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "iu"));
   q.addEventListener("input", () => {
-    const t = q.value.trim().toLowerCase();
-    list = t ? data.nodes.filter((n) => [n.title, n.summary, (n.tags || []).join(" ")].join(" ").toLowerCase().includes(t)) : [];
-    found = t ? new Set(list.map((n) => n.id)) : null;
+    const res = words(q.value);
+    clear.hidden = !q.value;
+    if (!res.length) { list = []; found = null; }
+    else {
+      const hay = (n) => [n.title, (n.tags || []).join(" "), n.text || ""].join(" \n ");
+      const scored = data.nodes.filter((n) => res.every((r) => r.test(hay(n))))
+        .map((n) => ({ n, s: res.every((r) => r.test(n.title)) ? 0 : 1 }));
+      scored.sort((a, b) => a.s - b.s || a.n.title.localeCompare(b.n.title));
+      list = scored.map((x) => x.n);
+      found = new Set(list.map((n) => n.id));
+    }
     sel = 0; showHits(); repaint();
   });
+  clear.addEventListener("click", () => { q.value = ""; q.dispatchEvent(new Event("input")); q.focus(); });
   q.addEventListener("keydown", (e) => {
     if (e.key === "ArrowDown") { sel = Math.min(sel + 1, Math.min(list.length, 10) - 1); showHits(); e.preventDefault(); }
     if (e.key === "ArrowUp") { sel = Math.max(sel - 1, 0); showHits(); e.preventDefault(); }
