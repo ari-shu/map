@@ -3,9 +3,6 @@ title: "John Dewey"
 publish: true
 type: SEP entry
 source: https://plato.stanford.edu/entries/dewey/
-tags:
-  - reading
-  - sep-entry
 ---
 
 Stanford Encyclopedia of Philosophy entry by David Hildebrand.

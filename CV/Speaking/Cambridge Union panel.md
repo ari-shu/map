@@ -2,8 +2,6 @@
 title: "Panel at the Cambridge Union"
 publish: true
 type: Talk
-tags:
-  - talk
 ---
 
 ![[speaking-cambridge-union-2026.jpg]]

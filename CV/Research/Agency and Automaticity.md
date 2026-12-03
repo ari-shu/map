@@ -2,8 +2,6 @@
 title: "Agency and Automaticity: Examining implicit prejudice through the lens of Deweyan habits"
 publish: true
 type: Thesis
-tags:
-  - thesis
 ---
 
 On how psychologists operationalize implicit bias, and the limits of drawing conclusions about human agency from behavioral measures.

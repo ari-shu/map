@@ -2,8 +2,6 @@
 title: "Measuring the impact of AI tutoring, from near transfer to standardised tests: An expanded RCT in UK mathematics classrooms"
 publish: true
 type: Report
-tags:
-  - report
 ---
 
 At Eedi I led a major analysis stream of this RCT (N = 22,749 interactions), measuring the cognitive and epistemic impacts of AI on adolescent learning.

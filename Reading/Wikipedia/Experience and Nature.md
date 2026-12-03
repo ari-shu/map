@@ -3,9 +3,6 @@ title: "Experience and Nature"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Experience_and_Nature
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Experience_and_Nature)

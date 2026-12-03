@@ -3,9 +3,6 @@ title: "Neon Genesis Evangelion"
 publish: false
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Neon_Genesis_Evangelion
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Neon_Genesis_Evangelion)

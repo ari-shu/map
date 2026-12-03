@@ -3,9 +3,6 @@ title: "Gregory Bateson"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Gregory_Bateson
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Gregory_Bateson)

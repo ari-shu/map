@@ -1,8 +1,6 @@
 ---
 title: "Measurement and method"
 publish: true
-tags:
-  - theme
 ---
 
 How to measure constructs like learning, judgment, and bias, and what behavioral measures can and cannot tell us about people.

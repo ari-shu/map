@@ -3,9 +3,6 @@ title: "Making up People"
 publish: true
 type: Journal article
 source: https://doi.org/10.1177/13684310122225154
-tags:
-  - reading
-  - journal-article
 ---
 
 By Ian Hacking.

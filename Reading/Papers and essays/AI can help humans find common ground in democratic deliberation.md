@@ -3,9 +3,6 @@ title: "AI can help humans find common ground in democratic deliberation"
 publish: true
 type: Journal article
 source: https://doi.org/10.1126/science.adq2852
-tags:
-  - reading
-  - journal-article
 ---
 
 The *Science* paper introducing the Habermas Machine.

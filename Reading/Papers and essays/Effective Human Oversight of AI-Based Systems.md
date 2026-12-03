@@ -3,9 +3,6 @@ title: "Effective Human Oversight of AI-Based Systems: A Signal Detection Perspe
 publish: true
 type: Journal article
 source: https://doi.org/10.1007/s11023-024-09701-0
-tags:
-  - reading
-  - journal-article
 ---
 
 *Journal article* · [Open it](https://doi.org/10.1007/s11023-024-09701-0)

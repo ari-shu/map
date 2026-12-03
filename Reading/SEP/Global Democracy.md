@@ -3,9 +3,6 @@ title: "Global Democracy"
 publish: true
 type: SEP entry
 source: https://plato.stanford.edu/archives/spr2025/entries/global-democracy/
-tags:
-  - reading
-  - sep-entry
 ---
 
 *SEP entry* · [Open it](https://plato.stanford.edu/archives/spr2025/entries/global-democracy/)

@@ -1,8 +1,6 @@
 ---
 title: "Democracy"
 publish: true
-tags:
-  - theme
 ---
 
 *Can AI be useful in eliciting preferences from pluralist groups?*

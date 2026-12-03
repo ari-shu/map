@@ -3,9 +3,6 @@ title: "A Roadmap to Pluralistic Alignment"
 publish: true
 type: Preprint
 source: https://arxiv.org/abs/2402.05070
-tags:
-  - reading
-  - preprint
 ---
 
 *Preprint* · [Open it](https://arxiv.org/abs/2402.05070)

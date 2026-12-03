@@ -2,8 +2,6 @@
 title: "AI Tutors and the Social Conditions of Growth"
 publish: true
 type: Thesis
-tags:
-  - thesis
 ---
 
 **Authors:** **Ariella Shulman**

@@ -74,3 +74,6 @@ plugins:
   # The map lives under ari-shu.github.io, so it needs no CNAME file.
   - source: "@quartz-community/cname"
     enabled: false
+  # No tag pages: themes are linked pages instead, which keeps the graph tidy.
+  - source: "@quartz-community/tag-page"
+    enabled: false

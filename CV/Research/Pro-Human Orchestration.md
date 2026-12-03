@@ -2,8 +2,6 @@
 title: "Pro-Human Orchestration (ε-PHO): Investing ε of Output into People"
 publish: true
 type: Working paper
-tags:
-  - working-paper
 ---
 
 ε-PHO is a pro-human multi-agent orchestration framework, part of my work designing interfaces that preserve human judgment.

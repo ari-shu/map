@@ -2,8 +2,6 @@
 title: "Responsible Design, Use, and Governance of Intelligent Systems"
 publish: true
 type: Talk
-tags:
-  - talk
 ---
 
 Invited talk at the Centre for Human-Inspired AI (CHIA) Workshop.

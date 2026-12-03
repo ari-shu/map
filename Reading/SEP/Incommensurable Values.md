@@ -3,9 +3,6 @@ title: "Incommensurable Values"
 publish: true
 type: SEP entry
 source: https://plato.stanford.edu/archives/spr2025/entries/value-incommensurable/
-tags:
-  - reading
-  - sep-entry
 ---
 
 *SEP entry* · [Open it](https://plato.stanford.edu/archives/spr2025/entries/value-incommensurable/)

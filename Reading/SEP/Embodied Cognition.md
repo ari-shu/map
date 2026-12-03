@@ -3,9 +3,6 @@ title: "Embodied Cognition"
 publish: true
 type: SEP entry
 source: https://plato.stanford.edu/entries/embodied-cognition/
-tags:
-  - reading
-  - sep-entry
 ---
 
 Stanford Encyclopedia of Philosophy entry by Guy Dove.

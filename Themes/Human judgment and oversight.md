@@ -1,8 +1,6 @@
 ---
 title: "Human judgment and oversight"
 publish: true
-tags:
-  - theme
 ---
 
 When do people override AI, when do they defer to it, and how can interfaces preserve their judgment and skills?

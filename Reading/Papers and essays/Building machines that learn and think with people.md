@@ -3,9 +3,6 @@ title: "Building machines that learn and think with people"
 publish: true
 type: Journal article
 source: https://www.nature.com/articles/s41562-024-01991-9
-tags:
-  - reading
-  - journal-article
 ---
 
 *Journal article* · [Open it](https://www.nature.com/articles/s41562-024-01991-9)

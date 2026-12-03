@@ -3,9 +3,6 @@ title: "John Ruskin"
 publish: false
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/John_Ruskin
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/John_Ruskin)

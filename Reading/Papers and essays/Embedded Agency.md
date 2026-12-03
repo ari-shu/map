@@ -3,9 +3,6 @@ title: "Embedded Agency"
 publish: true
 type: Essay series
 source: https://www.alignmentforum.org/s/Rm6oQRJJmhGCcLvxh
-tags:
-  - reading
-  - essay-series
 ---
 
 *Essay series* · [Open it](https://www.alignmentforum.org/s/Rm6oQRJJmhGCcLvxh)

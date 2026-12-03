@@ -3,9 +3,6 @@ title: "Uncertainty as a Form of Transparency: Measuring, Communicating, and Usi
 publish: true
 type: Conference paper
 source: https://doi.org/10.1145/3461702.3462571
-tags:
-  - reading
-  - conference-paper
 ---
 
 *Conference paper* · [Open it](https://doi.org/10.1145/3461702.3462571)

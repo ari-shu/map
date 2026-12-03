@@ -3,9 +3,6 @@ title: "Computational social choice"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Computational_social_choice
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Computational_social_choice)

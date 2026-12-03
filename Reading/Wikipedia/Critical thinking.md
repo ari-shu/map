@@ -3,9 +3,6 @@ title: "Critical thinking"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Critical_thinking
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Critical_thinking)

@@ -2,8 +2,6 @@
 title: "Fox Center for Humanistic Inquiry"
 publish: true
 type: Fellowship
-tags:
-  - position
 ---
 
 ![[speaking-fox-center-2025.jpg]]

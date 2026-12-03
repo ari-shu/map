@@ -3,9 +3,6 @@ title: "Soft despotism"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Soft_despotism
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Soft_despotism)

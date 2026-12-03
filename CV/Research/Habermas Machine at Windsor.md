@@ -2,8 +2,6 @@
 title: "Deploying the Habermas Machine during High-Stakes Deliberation: A Case Study"
 publish: true
 type: Working paper
-tags:
-  - working-paper
 ---
 
 I designed and ran the first live, in-person deployment of the Habermas Machine, an AI mediator, to facilitate high-stakes deliberation between UK faith leaders at Windsor Castle.

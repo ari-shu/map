@@ -3,9 +3,6 @@ title: "Habitus (sociology)"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Habitus_(sociology)
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Habitus_(sociology))

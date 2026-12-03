@@ -2,8 +2,6 @@
 title: "Independent coursework"
 publish: true
 type: Coursework
-tags:
-  - education
 ---
 
 - AI Measurement Science (Stanford CS 321M); see [[AI Measurement Science|the textbook]]

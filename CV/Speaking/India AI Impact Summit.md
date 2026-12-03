@@ -2,8 +2,6 @@
 title: "India AI Impact Summit"
 publish: true
 type: Talk
-tags:
-  - talk
 ---
 
 ![[speaking-india-ai-summit-2026.jpg]]

@@ -3,9 +3,6 @@ title: "Does better work always mean better workers?"
 publish: true
 type: Essay
 source: https://research.google/blog/does-better-work-always-mean-better-workers/
-tags:
-  - reading
-  - essay
 ---
 
 *Essay* · [Open it](https://research.google/blog/does-better-work-always-mean-better-workers/)

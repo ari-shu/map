@@ -2,8 +2,6 @@
 title: "SecondThought"
 publish: true
 type: Project
-tags:
-  - project
 ---
 
 An in-line writing tool that prompts critical thinking, built at the University of Cambridge.

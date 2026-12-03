@@ -3,9 +3,6 @@ title: "What failure looks like"
 publish: true
 type: Essay
 source: https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like
-tags:
-  - reading
-  - essay
 ---
 
 *Essay* · [Open it](https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like)

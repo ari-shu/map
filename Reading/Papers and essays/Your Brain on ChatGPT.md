@@ -3,9 +3,6 @@ title: "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI A
 publish: true
 type: Report
 source: https://www.media.mit.edu/publications/your-brain-on-chatgpt/
-tags:
-  - reading
-  - report
 ---
 
 *Report* · [Open it](https://www.media.mit.edu/publications/your-brain-on-chatgpt/)

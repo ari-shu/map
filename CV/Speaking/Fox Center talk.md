@@ -2,8 +2,6 @@
 title: "Notions of Agency in the Psychological Treatment of Implicit Bias"
 publish: true
 type: Talk
-tags:
-  - talk
 ---
 
 Invited talk at the Fox Center for Humanistic Inquiry.

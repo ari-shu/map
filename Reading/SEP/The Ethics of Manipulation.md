@@ -3,9 +3,6 @@ title: "The Ethics of Manipulation"
 publish: true
 type: SEP entry
 source: https://plato.stanford.edu/entries/ethics-manipulation/
-tags:
-  - reading
-  - sep-entry
 ---
 
 *SEP entry* · [Open it](https://plato.stanford.edu/entries/ethics-manipulation/)

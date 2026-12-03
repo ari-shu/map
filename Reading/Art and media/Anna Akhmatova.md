@@ -3,9 +3,6 @@ title: "Anna Akhmatova"
 publish: false
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Anna_Akhmatova
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Anna_Akhmatova)

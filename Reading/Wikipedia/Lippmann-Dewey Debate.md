@@ -3,9 +3,6 @@ title: "Lippmann–Dewey Debate"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Lippmann%E2%80%93Dewey_Debate
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Lippmann%E2%80%93Dewey_Debate)

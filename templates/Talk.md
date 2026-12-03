@@ -2,8 +2,6 @@
 title: ""
 publish: false
 type: Talk
-tags:
-  - talk
 ---
 
 %%Drag a photo in here (it will be saved to the assets folder).%%

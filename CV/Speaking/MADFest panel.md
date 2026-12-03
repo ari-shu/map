@@ -2,8 +2,6 @@
 title: "The AI Social Contract"
 publish: true
 type: Talk
-tags:
-  - talk
 ---
 
 ![[speaking-madfest-2026.jpg]]

@@ -2,8 +2,6 @@
 title: "Designing for Hybrid Human–AI Workforces"
 publish: true
 type: Report
-tags:
-  - report
 ---
 
 **Authors:** Accenture Singapore, Cambridge Trustworthy AI Lab (incl. **Shulman**)

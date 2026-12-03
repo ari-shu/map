@@ -3,9 +3,6 @@ title: "Desirable difficulty"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Desirable_difficulty
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Desirable_difficulty)

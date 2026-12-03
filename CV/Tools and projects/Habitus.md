@@ -2,8 +2,6 @@
 title: "Habitus"
 publish: true
 type: Project
-tags:
-  - project
 ---
 
 A behavioral insights nudging tool for preserving human skills, built at the University of Cambridge. It is named after the sociological concept of [[Habitus (sociology)|habitus]].

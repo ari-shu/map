@@ -3,9 +3,6 @@ title: "Pedagogy of the Oppressed"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Pedagogy_of_the_Oppressed
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Pedagogy_of_the_Oppressed)

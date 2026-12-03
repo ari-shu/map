@@ -2,8 +2,6 @@
 title: "Institutional Stylization of Large Language Models"
 publish: true
 type: Talk
-tags:
-  - talk
 ---
 
 ![[speaking-ellis-hcml-2026.webp]]

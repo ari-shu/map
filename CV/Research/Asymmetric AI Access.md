@@ -2,8 +2,6 @@
 title: "Asymmetric AI Access Changes How Co-Authors Collaborate"
 publish: true
 type: Working paper
-tags:
-  - working-paper
 ---
 
 A human-subjects study of how AI disrupts co-authorship.

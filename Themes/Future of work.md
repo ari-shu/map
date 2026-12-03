@@ -1,8 +1,6 @@
 ---
 title: "Future of work"
 publish: true
-tags:
-  - theme
 ---
 
 *How does automation affect human agency?*

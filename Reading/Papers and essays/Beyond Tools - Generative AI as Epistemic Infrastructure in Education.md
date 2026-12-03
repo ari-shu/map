@@ -3,9 +3,6 @@ title: "Beyond Tools: Generative AI as Epistemic Infrastructure in Education"
 publish: true
 type: Preprint
 source: https://arxiv.org/abs/2504.06928
-tags:
-  - reading
-  - preprint
 ---
 
 *Preprint* · [Open it](https://arxiv.org/abs/2504.06928)

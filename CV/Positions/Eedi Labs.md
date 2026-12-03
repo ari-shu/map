@@ -2,8 +2,6 @@
 title: "Eedi Labs"
 publish: true
 type: Position
-tags:
-  - position
 ---
 
 **Research Intern**, Eedi Labs, London. March to September 2026, in Eedi's partnership with Google DeepMind.

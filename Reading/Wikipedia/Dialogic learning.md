@@ -3,9 +3,6 @@ title: "Dialogic learning"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Dialogic_learning
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Dialogic_learning)

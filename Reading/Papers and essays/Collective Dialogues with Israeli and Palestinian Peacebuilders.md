@@ -3,9 +3,6 @@ title: "Using Collective Dialogues and AI to Find Common Ground Between Israeli 
 publish: true
 type: Preprint
 source: https://arxiv.org/abs/2503.01769
-tags:
-  - reading
-  - preprint
 ---
 
 *Preprint* · [Open it](https://arxiv.org/abs/2503.01769)

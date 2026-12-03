@@ -1,8 +1,6 @@
 ---
 title: "Alignment and safety"
 publish: true
-tags:
-  - theme
 ---
 
 Aligning AI systems with the plural values of the people who use them, including what happens to safety guardrails once models leave the lab.

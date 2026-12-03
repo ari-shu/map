@@ -3,9 +3,6 @@ title: "Implicit-association test"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Implicit-association_test
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Implicit-association_test)

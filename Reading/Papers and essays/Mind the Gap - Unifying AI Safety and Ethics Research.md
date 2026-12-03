@@ -3,9 +3,6 @@ title: "Mind the Gap! Pathways Towards Unifying AI Safety and Ethics Research"
 publish: true
 type: Preprint
 source: https://arxiv.org/abs/2512.10058
-tags:
-  - reading
-  - preprint
 ---
 
 *Preprint* · [Open it](https://arxiv.org/abs/2512.10058)

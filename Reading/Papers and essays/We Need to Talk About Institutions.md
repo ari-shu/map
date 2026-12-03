@@ -3,9 +3,6 @@ title: "We Need to Talk About Institutions"
 publish: true
 type: Essay
 source: https://trustworthyailab.substack.com/p/we-need-to-talk-about-institutions
-tags:
-  - reading
-  - essay
 ---
 
 *Essay* · [Open it](https://trustworthyailab.substack.com/p/we-need-to-talk-about-institutions)

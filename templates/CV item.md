@@ -2,8 +2,6 @@
 title: ""
 publish: false
 type: Working paper
-tags:
-  - working-paper
 ---
 
 **Authors:** 

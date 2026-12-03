@@ -3,9 +3,6 @@ title: "AI Measurement Science"
 publish: true
 type: Textbook
 source: https://aimslab.stanford.edu/textbook/
-tags:
-  - reading
-  - textbook
 ---
 
 *Textbook* · [Open it](https://aimslab.stanford.edu/textbook/)

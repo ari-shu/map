@@ -3,9 +3,6 @@ title: "Designing Against Deskilling: Metacognitive Feedback Reduces Cognitive O
 publish: true
 type: Preprint
 source: https://arxiv.org/abs/2609.20143
-tags:
-  - reading
-  - preprint
 ---
 
 *Preprint* · [Open it](https://arxiv.org/abs/2609.20143)

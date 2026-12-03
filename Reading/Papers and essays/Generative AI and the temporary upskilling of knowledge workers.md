@@ -3,9 +3,6 @@ title: "Generative AI and the temporary upskilling of knowledge workers"
 publish: true
 type: Journal article
 source: https://www.nature.com/articles/s41562-026-02566-6
-tags:
-  - reading
-  - journal-article
 ---
 
 *Journal article* · [Open it](https://www.nature.com/articles/s41562-026-02566-6)

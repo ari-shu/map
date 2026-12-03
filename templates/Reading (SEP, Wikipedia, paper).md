@@ -3,8 +3,6 @@ title: ""
 publish: false
 type: SEP entry
 source: 
-tags:
-  - influence
 ---
 
 %%Who wrote it, and when.%%

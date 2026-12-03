@@ -3,9 +3,6 @@ title: "AI tutoring can safely and effectively support students: An exploratory 
 publish: true
 type: Preprint
 source: https://arxiv.org/abs/2512.23633
-tags:
-  - reading
-  - preprint
 ---
 
 *Preprint* · [Open it](https://arxiv.org/abs/2512.23633)

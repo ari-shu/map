@@ -3,9 +3,6 @@ title: "Second-order cybernetics"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Second-order_cybernetics
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Second-order_cybernetics)

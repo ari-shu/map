@@ -3,9 +3,6 @@ title: "Kitsch"
 publish: false
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Kitsch
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Kitsch)

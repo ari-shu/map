@@ -1,8 +1,6 @@
 ---
 title: "Education"
 publish: true
-tags:
-  - theme
 ---
 
 *What does good teaching look like; can an LLM be a good teacher?*

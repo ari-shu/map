@@ -3,9 +3,6 @@ title: "The Work of the Future: Building Better Jobs in an Age of Intelligent Ma
 publish: true
 type: Book
 source: https://direct.mit.edu/books/book/5246/The-Work-of-the-FutureBuilding-Better-Jobs-in-an
-tags:
-  - reading
-  - book
 ---
 
 *Book* · [Open it](https://direct.mit.edu/books/book/5246/The-Work-of-the-FutureBuilding-Better-Jobs-in-an)

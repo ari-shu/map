@@ -1,8 +1,6 @@
 ---
 title: "Social institutions"
 publish: true
-tags:
-  - theme
 ---
 
 *How does AI disrupt historical patterns of epistemic authority?*

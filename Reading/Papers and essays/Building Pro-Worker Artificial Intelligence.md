@@ -3,9 +3,6 @@ title: "Building Pro-Worker Artificial Intelligence"
 publish: true
 type: Report
 source: https://economics.mit.edu/sites/default/files/2026-03/Building%20Pro-Worker%20Artificial%20Intelligence.pdf
-tags:
-  - reading
-  - report
 ---
 
 *Report* · [Open it](https://economics.mit.edu/sites/default/files/2026-03/Building%20Pro-Worker%20Artificial%20Intelligence.pdf)

@@ -3,9 +3,6 @@ title: "Pragmatism"
 publish: true
 type: SEP entry
 source: https://plato.stanford.edu/entries/pragmatism/
-tags:
-  - reading
-  - sep-entry
 ---
 
 Stanford Encyclopedia of Philosophy entry by Catherine Legg and Christopher Hookway.

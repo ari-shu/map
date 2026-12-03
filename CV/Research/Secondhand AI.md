@@ -2,8 +2,6 @@
 title: "Secondhand AI: The Spillover Effects of Individual AI Assistance"
 publish: true
 type: Working paper
-tags:
-  - working-paper
 ---
 
 A human-subjects study of how AI propagates through social chains.

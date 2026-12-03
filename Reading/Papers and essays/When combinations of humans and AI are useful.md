@@ -3,9 +3,6 @@ title: "When combinations of humans and AI are useful: A systematic review and m
 publish: true
 type: Journal article
 source: https://www.nature.com/articles/s41562-024-02024-1
-tags:
-  - reading
-  - journal-article
 ---
 
 *Journal article* · [Open it](https://www.nature.com/articles/s41562-024-02024-1)

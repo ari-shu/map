@@ -2,8 +2,6 @@
 title: "The Impact of Synthetic Media and Misinformation on Global Conflicts"
 publish: true
 type: Talk
-tags:
-  - talk
 ---
 
 Invited talk at the UK Commission on Interfaith Relations.

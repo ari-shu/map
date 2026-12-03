@@ -2,8 +2,6 @@
 title: "University of Cambridge"
 publish: true
 type: Position
-tags:
-  - position
 ---
 
 **Research Assistant**, Centre for Human-Inspired AI (CHIA), Trustworthy AI ([TRACE](https://trace-lab.ai/)) Lab. July 2026 to present.

@@ -3,9 +3,6 @@ title: "Education as an AI safety area"
 publish: true
 type: Essay
 source: https://substack.com/@ruxandrabio/p-216292912
-tags:
-  - reading
-  - essay
 ---
 
 *Essay* · [Open it](https://substack.com/@ruxandrabio/p-216292912)

@@ -2,8 +2,6 @@
 title: "Alignment After the Lab: Implications of Stylization for AI Safety Research"
 publish: true
 type: Working paper
-tags:
-  - working-paper
 ---
 
 On the risk of guardrail erosion when LLMs enter the real world.

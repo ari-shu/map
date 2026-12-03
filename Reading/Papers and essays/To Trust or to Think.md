@@ -3,9 +3,6 @@ title: "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overrelianc
 publish: true
 type: Paper
 source: https://arxiv.org/abs/2102.09692
-tags:
-  - reading
-  - paper
 ---
 
 *Paper* · [Open it](https://arxiv.org/abs/2102.09692)

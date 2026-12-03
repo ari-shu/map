@@ -3,9 +3,6 @@ title: "Construct validity"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Construct_validity
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Construct_validity)

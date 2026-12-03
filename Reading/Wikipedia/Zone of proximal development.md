@@ -3,9 +3,6 @@ title: "Zone of proximal development"
 publish: true
 type: Wikipedia
 source: https://en.wikipedia.org/wiki/Zone_of_proximal_development
-tags:
-  - reading
-  - wikipedia
 ---
 
 *Wikipedia* · [Open it](https://en.wikipedia.org/wiki/Zone_of_proximal_development)
