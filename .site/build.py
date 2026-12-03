@@ -209,6 +209,7 @@ def main():
             "source": meta.get("source") or "",
             "tags": meta.get("tags") if isinstance(meta.get("tags"), list) else ([meta["tags"]] if meta.get("tags") else []),
             "summary": plain(n["body"])[:220],
+            "text": html.unescape(re.sub(r"<[^>]+>", " ", render(n["body"], ids))).strip(),
             "html": render(n["body"], ids),
             "image": img.group(1).strip() if img else "",
         })
