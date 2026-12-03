@@ -16,7 +16,7 @@ text.show { opacity: 1; }
 #tip b { display: block; font-weight: 600; margin-bottom: 2px; }
 #tip span { color: #9a9a9a; }
 
-#pop { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.45); display: flex; align-items: center; justify-content: center; padding: 20px; }
+#pop { position: fixed; z-index: 5; inset: 0; background: rgba(0, 0, 0, 0.45); display: flex; align-items: center; justify-content: center; padding: 20px; }
 #pop[hidden] { display: none; }
 #card { position: relative; width: min(560px, 100%); max-height: 80vh; overflow: auto; background: #262626; border: 1px solid #3a3a3a; border-radius: 8px; padding: 18px 22px; box-sizing: border-box; }
 #x { position: absolute; top: 8px; right: 10px; background: none; border: 0; color: #8a8a8a; font-size: 20px; cursor: pointer; }
@@ -38,3 +38,11 @@ a { color: #a882ff; }
 #links .tags { margin-top: 6px; color: #6f6f6f; }
 #body img[width] { display: inline-block; height: auto; margin: 0 6px 8px 0; vertical-align: top; }
 .embed .name, .embed .hint { display: none; }
+.search { position: fixed; top: 10px; right: 14px; width: 220px; z-index: 2; }
+#q { width: 100%; box-sizing: border-box; background: #262626; border: 1px solid #3a3a3a; border-radius: 6px; color: #dadada; font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; padding: 6px 9px; outline: none; }
+#q:focus { border-color: #a882ff; }
+#hits { list-style: none; margin: 4px 0 0; padding: 0; background: #262626; border: 1px solid #3a3a3a; border-radius: 6px; max-height: 50vh; overflow: auto; }
+#hits:empty { display: none; }
+#hits li { padding: 6px 9px; font-size: 12.5px; color: #c8c8c8; cursor: pointer; }
+#hits li:hover, #hits li.on { background: #333; color: #fff; }
+.embed .search { display: none; }
