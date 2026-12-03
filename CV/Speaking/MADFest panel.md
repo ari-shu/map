@@ -1,5 +1,5 @@
 ---
-title: "Panel at MAD//Fest"
+title: "The AI Social Contract"
 publish: true
 type: Talk
 tags:

@@ -1,5 +1,5 @@
 ---
-title: "Stakeholder dialogue at the India AI Impact Summit"
+title: "India AI Impact Summit"
 publish: true
 type: Talk
 tags:
@@ -8,9 +8,9 @@ tags:
 
 ![[speaking-india-ai-summit-2026.jpg]]
 
-Organizing a stakeholder dialogue at the India AI Impact Summit.
+UK Delegate with the British High Commission. I organized a stakeholder dialogue at the summit.
 
 **When and where:** February 2026, Delhi, India
-**Related:** [[Talks]] · [[Democracy]] · [[Reflections from Delhi]]
+**Related:** [[Talks]] · [[Reflections from Delhi]] · [[Service]]
 
 %%Add a sentence or two on what you talked about.%%

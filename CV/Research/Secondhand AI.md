@@ -6,11 +6,11 @@ tags:
   - working-paper
 ---
 
-**Authors:** Bhatt, Collins, Villegas Moreno, **Shulman**, Liu, Sucholutsky, Horvitz
+A human-subjects study of how AI propagates through social chains.
+
+**Authors:** Bhatt, Collins, Villegas, **Shulman**, Liu, Sucholutsky, Horvitz
 **Status:** Working paper
-
-**Themes:** [[Future of work]] · [[Social institutions]]
-
+**Themes:** [[Social institutions]] · [[Future of work]]
 **Context:** [[University of Cambridge]]
 
-%%Add a two or three sentence summary here, in your own words. Text between double percent signs never appears on the site.%%
+%%Add a two or three sentence summary in your own words. Text between double percent signs never appears on the site.%%

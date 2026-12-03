@@ -1,20 +1,26 @@
 ---
-title: University of Cambridge
+title: "University of Cambridge"
 publish: true
 type: Position
 tags:
   - position
 ---
 
-Research Assistant at the [Trustworthy AI (TRACE) Lab](https://trace-lab.ai/) in the Centre for Human-Inspired AI (CHIA). My research has been supported by the Cosmos Institute, King's E-Lab, and Murray Edwards College.
+**Research Assistant**, Centre for Human-Inspired AI (CHIA), Trustworthy AI ([TRACE](https://trace-lab.ai/)) Lab. July 2026 to present.
 
-## Work from here
+I research human-AI interaction with mixed-methods human-subjects experiments, and design interfaces that preserve human judgment. My research has been supported by the Cosmos Institute, King's E-Lab, and Murray Edwards College.
 
-- [[Alignment After the Lab]]
-- [[Asymmetric AI Access]]
-- [[Secondhand AI]]
-- [[Pro-Human Orchestration]]
-- [[Hybrid Human-AI Workforces]]
-- [[King's E-Lab demo]]
+## Experiments
+- [[Secondhand AI]]: how AI propagates through social chains
+- [[Asymmetric AI Access]]: how AI disrupts co-authorship
+- [[Alignment After the Lab]]: guardrail erosion when LLMs enter the real world
 
-**See also:** [[Positions and education]] · [[MPhil, University of Cambridge]]
+## Interfaces that preserve human judgment
+- [[Pro-Human Orchestration|ε-PHO]] and [[Hybrid Human-AI Workforces]]
+- [[Habitus]]
+- [[SecondThought]]
+
+## Deliberation
+- [[Habermas Machine at Windsor]]
+
+**See also:** [[Positions and education]] · [[MPhil, University of Cambridge]] · [[CHIA Workshop]]
