@@ -5,8 +5,8 @@
   data.links.forEach((l) => { nbrs.get(l.source).add(l.target); nbrs.get(l.target).add(l.source); });
 
   const GREY = "#9a9a9a", DIM = "#3a3a3a", HI = "#a882ff";
-  let over = null;
-  const on = (id) => !over || id === over.id || nbrs.get(over.id).has(id);
+  let over = null, found = null;
+  const on = (id) => (over ? id === over.id || nbrs.get(over.id).has(id) : !found || found.has(id));
   const lid = (x) => (typeof x === "object" ? x.id : x);
 
   const el = document.getElementById("map");
@@ -19,7 +19,7 @@
     .nodeVal((d) => 1 + nbrs.get(d.id).size * 0.7)
     .nodeResolution(14)
     .nodeOpacity(0.95)
-    .nodeColor((d) => (over && d.id === over.id ? HI : on(d.id) ? GREY : DIM))
+    .nodeColor((d) => ((over && d.id === over.id) || (!over && found && found.has(d.id)) ? HI : on(d.id) ? GREY : DIM))
     .nodeLabel((d) => `<b>${esc(d.title)}</b>${d.summary ? `<span>${esc(d.summary.slice(0, 140))}${d.summary.length > 140 ? "…" : ""}</span>` : ""}`)
     .linkColor((l) => (over && (lid(l.source) === over.id || lid(l.target) === over.id) ? HI : "#5a5a5a"))
     .linkOpacity(0.35)
@@ -69,10 +69,32 @@
     controls.update();
   }, { capture: true, passive: false });
 
+  // Search: matching dots light up; Enter or a click opens one.
+  const q = document.getElementById("q"), hits = document.getElementById("hits");
+  let list = [], sel = 0;
+  const repaint = () => graph.nodeColor(graph.nodeColor()).linkColor(graph.linkColor()).linkWidth(graph.linkWidth());
+  function showHits() {
+    hits.innerHTML = list.slice(0, 10).map((n, i) => `<li data-id="${n.id}" class="${i === sel ? "on" : ""}">${esc(n.title)}</li>`).join("");
+  }
+  q.addEventListener("input", () => {
+    const t = q.value.trim().toLowerCase();
+    list = t ? data.nodes.filter((n) => [n.title, n.summary, (n.tags || []).join(" ")].join(" ").toLowerCase().includes(t)) : [];
+    found = t ? new Set(list.map((n) => n.id)) : null;
+    sel = 0; showHits(); repaint();
+  });
+  q.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown") { sel = Math.min(sel + 1, Math.min(list.length, 10) - 1); showHits(); e.preventDefault(); }
+    if (e.key === "ArrowUp") { sel = Math.max(sel - 1, 0); showHits(); e.preventDefault(); }
+    if (e.key === "Enter" && list[sel]) open(list[sel].id);
+    if (e.key === "Escape") { q.value = ""; q.dispatchEvent(new Event("input")); q.blur(); }
+  });
+  hits.addEventListener("click", (e) => { const li = e.target.closest("li"); if (li) open(li.dataset.id); });
+
   const pop = document.getElementById("pop");
   function open(id) {
     const n = byId.get(id);
     if (!n) return;
+    hits.innerHTML = ""; q.blur();
     document.getElementById("title").textContent = n.title;
     let body = n.html;
     if (n.kind === "theme" || n.kind === "category") { const c = body.search(/<h\d|<ul/); if (c >= 0) body = body.slice(0, c); }
