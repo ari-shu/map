@@ -52,6 +52,10 @@ plugins:
         depth: 2
         showTags: false
         scale: 1
+        repelForce: 0.9
+        linkDistance: 40
+        opacityScale: 3
+        fontSize: 0.55
       globalGraph:
         showTags: false
     layout:
