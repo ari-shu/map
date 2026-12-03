@@ -3,61 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ariella Shulman · Research map</title>
-<meta name="description" content="An interactive map of Ariella Shulman's research, projects, talks, and reading.">
-<meta property="og:title" content="Ariella Shulman · Research map">
-<meta property="og:description" content="An interactive map of research on AI, human learning, and society.">
+<title>Ariella Shulman · map</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="map.css">
 </head>
 <body>
-<div id="map" aria-label="Research map"></div>
-
-<header class="intro panel">
-  <h1><a href="https://ari-shu.github.io">Ariella Shulman</a></h1>
-  <p id="intro-text"></p>
-  <p class="hint">Hover a point to preview it. Click to open it. Scroll to zoom, drag to move.</p>
-</header>
-
-<div class="search panel">
-  <input id="search" type="search" placeholder="Search the map" autocomplete="off" aria-label="Search the map">
-  <ul id="results" role="listbox"></ul>
-</div>
-
-<aside class="legend panel" aria-label="Legend">
-  <button class="legend-toggle" id="legend-toggle" aria-expanded="true">Themes</button>
-  <div id="legend-body">
-    <ul id="legend-themes"></ul>
-    <div class="key">
-      <span><i class="k-work"></i>My work</span>
-      <span><i class="k-reading"></i>Reading</span>
-      <span><i class="k-section"></i>CV section</span>
-    </div>
+<div id="map"></div>
+<a class="name" href="https://ari-shu.github.io">Ariella Shulman</a>
+<div id="tip" hidden></div>
+<div id="pop" hidden>
+  <div id="card">
+    <button id="x" aria-label="Close">×</button>
+    <h2 id="title"></h2>
+    <div id="body"></div>
+    <div id="links"></div>
   </div>
-</aside>
-
-<div class="zoom panel">
-  <button id="zoom-in" aria-label="Zoom in">+</button>
-  <button id="zoom-out" aria-label="Zoom out">−</button>
-  <button id="zoom-fit" aria-label="Fit the whole map">⤢</button>
 </div>
-
-<div id="tooltip" role="tooltip" hidden></div>
-
-<div id="modal-backdrop" hidden>
-  <article id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-bar"></div>
-    <button class="modal-close" id="modal-close" aria-label="Close">×</button>
-    <div class="modal-scroll">
-      <p class="kicker" id="modal-kicker"></p>
-      <h2 id="modal-title"></h2>
-      <div id="modal-body"></div>
-      <a id="modal-source" target="_blank" rel="noopener" hidden>Open the original ↗</a>
-    </div>
-    <footer id="modal-footer"></footer>
-  </article>
-</div>
-
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.2/dist/d3.min.js" integrity="sha384-LxfWGZyh6PaLjBRPf7NWiEYs9Mn0UQ6ZmqbLLZhxlOBBNWF2a2K0Pfc5efkrNnhQ" crossorigin="anonymous"></script>
 <script src="map.js"></script>
 </body>
