@@ -31,3 +31,7 @@ a { color: #a882ff; }
 #links { border-top: 1px solid #3a3a3a; margin-top: 12px; padding-top: 10px; font-size: 13px; color: #8a8a8a; }
 #links:empty { display: none; }
 #links a { cursor: pointer; }
+.hint { position: fixed; top: 30px; left: 14px; color: #555; font-size: 11px; pointer-events: none; }
+.scene-tooltip { background: #262626 !important; border: 1px solid #3a3a3a; border-radius: 6px; padding: 8px 10px !important; font: 12.5px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important; color: #dadada !important; max-width: 260px; white-space: normal !important; }
+.scene-tooltip b { display: block; font-weight: 600; margin-bottom: 2px; }
+.scene-tooltip span { color: #9a9a9a; }

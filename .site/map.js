@@ -3,72 +3,47 @@
   const byId = new Map(data.nodes.map((n) => [n.id, n]));
   const nbrs = new Map(data.nodes.map((n) => [n.id, new Set()]));
   data.links.forEach((l) => { nbrs.get(l.source).add(l.target); nbrs.get(l.target).add(l.source); });
-  const r = (d) => 3 + Math.sqrt(nbrs.get(d.id).size) * 1.4;
+
+  const GREY = "#9a9a9a", DIM = "#3a3a3a", HI = "#a882ff";
+  let over = null;
+  const on = (id) => !over || id === over.id || nbrs.get(over.id).has(id);
+  const lid = (x) => (typeof x === "object" ? x.id : x);
 
   const el = document.getElementById("map");
-  const nodes = data.nodes.map((n) => ({ ...n }));
-  const links = data.links.map((l) => ({ ...l }));
-
-  const svg = d3.select(el).append("svg");
-  const g = svg.append("g");
-  const line = g.append("g").selectAll("line").data(links).join("line");
-  const node = g.append("g").selectAll("circle").data(nodes).join("circle").attr("r", r);
-  const label = g.append("g").selectAll("text").data(nodes).join("text")
-    .attr("text-anchor", "middle").text((d) => d.title);
-
-  const sim = d3.forceSimulation(nodes)
-    .force("link", d3.forceLink(links).id((d) => d.id).distance(40))
-    .force("charge", d3.forceManyBody().strength(-60))
-    .force("x", d3.forceX().strength(0.05))
-    .force("y", d3.forceY().strength(0.05))
-    .force("collide", d3.forceCollide().radius((d) => r(d) + 2))
-    .on("tick", () => {
-      line.attr("x1", (d) => d.source.x).attr("y1", (d) => d.source.y).attr("x2", (d) => d.target.x).attr("y2", (d) => d.target.y);
-      node.attr("cx", (d) => d.x).attr("cy", (d) => d.y);
-      label.attr("x", (d) => d.x).attr("y", (d) => d.y + r(d) + 11);
-    });
-
-  let k = 1, over = null;
-  const zoom = d3.zoom().scaleExtent([0.2, 6]).on("zoom", (e) => { g.attr("transform", e.transform); k = e.transform.k; paint(); });
-  svg.call(zoom).call(zoom.transform, d3.zoomIdentity.translate(el.clientWidth / 2, el.clientHeight / 2).scale(Math.min(1.4, Math.min(el.clientWidth, el.clientHeight) / 560)));
-
-  function paint() {
-    const near = over ? nbrs.get(over.id) : null;
-    const on = (d) => !over || d.id === over.id || near.has(d.id);
-    node.classed("faded", (d) => !on(d)).classed("hi", (d) => !!over && d.id === over.id);
-    line.classed("faded", (l) => !!over && l.source.id !== over.id && l.target.id !== over.id)
-      .classed("hi", (l) => !!over && (l.source.id === over.id || l.target.id === over.id));
-    label.classed("show", (d) => (over ? on(d) : k > 1.8));
-  }
-
-  const tip = document.getElementById("tip");
-  node
-    .on("mouseenter", (e, d) => {
-      over = d; paint();
-      tip.innerHTML = `<b>${esc(d.title)}</b>${d.summary ? `<span>${esc(d.summary.slice(0, 140))}${d.summary.length > 140 ? "…" : ""}</span>` : ""}`;
-      tip.hidden = false; place(e);
+  const graph = ForceGraph3D()(el)
+    .graphData({ nodes: data.nodes.map((n) => ({ ...n })), links: data.links.map((l) => ({ ...l })) })
+    .backgroundColor("#1e1e1e")
+    .showNavInfo(false)
+    .nodeRelSize(2.2)
+    .nodeVal((d) => 1 + nbrs.get(d.id).size)
+    .nodeResolution(14)
+    .nodeOpacity(0.95)
+    .nodeColor((d) => (over && d.id === over.id ? HI : on(d.id) ? GREY : DIM))
+    .nodeLabel((d) => `<b>${esc(d.title)}</b>${d.summary ? `<span>${esc(d.summary.slice(0, 140))}${d.summary.length > 140 ? "…" : ""}</span>` : ""}`)
+    .linkColor((l) => (over && (lid(l.source) === over.id || lid(l.target) === over.id) ? HI : "#5a5a5a"))
+    .linkOpacity(0.35)
+    .linkWidth((l) => (over && (lid(l.source) === over.id || lid(l.target) === over.id) ? 0.6 : 0))
+    .onNodeHover((d) => {
+      over = d || null;
+      el.style.cursor = d ? "pointer" : null;
+      graph.nodeColor(graph.nodeColor()).linkColor(graph.linkColor()).linkWidth(graph.linkWidth());
     })
-    .on("mousemove", place)
-    .on("mouseleave", () => { over = null; paint(); tip.hidden = true; })
-    .on("click", (e, d) => { e.stopPropagation(); open(d.id); })
-    .call(d3.drag()
-      .on("start", (e, d) => { if (!e.active) sim.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; })
-      .on("drag", (e, d) => { d.fx = e.x; d.fy = e.y; })
-      .on("end", (e, d) => { if (!e.active) sim.alphaTarget(0); d.fx = null; d.fy = null; }));
+    .onNodeClick((d) => open(d.id))
+    .onBackgroundClick(close);
 
-  function place(e) {
-    const b = tip.getBoundingClientRect();
-    let x = e.clientX + 14, y = e.clientY + 14;
-    if (x + b.width > innerWidth) x = e.clientX - b.width - 14;
-    if (y + b.height > innerHeight) y = e.clientY - b.height - 14;
-    tip.style.left = x + "px"; tip.style.top = y + "px";
-  }
+  graph.cooldownTicks(160).warmupTicks(40);
+  graph.d3Force("charge").strength(-40);
+  graph.d3Force("link").distance(35);
+  let fitted = false;
+  const fit = () => { if (!fitted) { fitted = true; graph.zoomToFit(800, 30); } };
+  graph.onEngineStop(fit);
+  setTimeout(fit, 2500);
+  addEventListener("resize", () => graph.width(innerWidth).height(innerHeight));
 
   const pop = document.getElementById("pop");
   function open(id) {
     const n = byId.get(id);
     if (!n) return;
-    tip.hidden = true;
     document.getElementById("title").textContent = n.title;
     let body = n.html;
     if (n.kind === "theme" || n.kind === "category") { const c = body.search(/<h\d|<ul/); if (c >= 0) body = body.slice(0, c); }
@@ -81,6 +56,11 @@
     pop.hidden = false;
     document.getElementById("card").scrollTop = 0;
     history.replaceState(null, "", "#" + id);
+    const node = graph.graphData().nodes.find((x) => x.id === id);
+    if (node && node.x !== undefined) {
+      const d = 220, len = Math.hypot(node.x, node.y, node.z) || 1, f = 1 + d / len;
+      graph.cameraPosition({ x: node.x * f, y: node.y * f, z: node.z * f }, node, 900);
+    }
   }
   function close() { pop.hidden = true; history.replaceState(null, "", location.pathname); }
   pop.addEventListener("click", (e) => {
@@ -91,7 +71,8 @@
   document.getElementById("x").onclick = close;
   addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
   const h = decodeURIComponent(location.hash.slice(1));
-  if (h && byId.has(h)) open(h);
+  if (h && byId.has(h)) setTimeout(() => open(h), 1500);
+  addEventListener("hashchange", () => { const x = decodeURIComponent(location.hash.slice(1)); if (x && byId.has(x) && pop.hidden) open(x); });
 
   function esc(s) { return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]); }
 })();
