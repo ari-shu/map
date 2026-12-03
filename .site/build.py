@@ -14,7 +14,7 @@ import sys
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else ".")
 OUT = os.path.join(ROOT, "public")
 SITE = os.path.join(ROOT, ".site")
-SKIP_DIRS = {".git", ".github", ".obsidian", ".site", "templates", "private", "public", "assets", "node_modules"}
+SKIP_DIRS = {".git", ".github", ".obsidian", ".site", "templates", "private", "public", "assets", "node_modules", ".trash"}
 
 # Theme pages, in legend order. The colour follows the theme everywhere.
 THEMES = [
@@ -64,8 +64,11 @@ def inline(s, ids):
     for m in token.finditer(s):
         out.append(fmt(html.escape(s[pos:m.start()], quote=False)))
         if m.group(1):
-            name = m.group(1).split("|")[0].strip()
-            out.append(f'<img src="assets/{html.escape(name)}" alt="" loading="lazy">')
+            parts = m.group(1).split("|")
+            name = parts[0].strip()
+            width = parts[1].strip() if len(parts) > 1 and parts[1].strip().isdigit() else ""
+            w = f' width="{width}"' if width else ""
+            out.append(f'<img src="assets/{html.escape(name)}" alt=""{w} loading="lazy">')
         elif m.group(2):
             target = m.group(2).strip()
             label = (m.group(3) or target).strip()
@@ -166,6 +169,8 @@ def main():
             # Every note is on the map unless it says publish: false.
             if str(meta.get("publish", "")).lower() == "false":
                 continue
+            if f.startswith("Untitled") and not body.strip():
+                continue
             notes.append({"name": f[:-3], "rel": rel, "meta": meta, "body": body})
 
     home = next((n for n in notes if n["rel"] == "index.md"), None)
@@ -250,10 +255,16 @@ def main():
         page = page.replace(f'"{f}"', f'"{f}?v={v}"')
     with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as fh:
         fh.write(page)
+    # Obsidian finds an embedded file by its name anywhere in the vault; do the same.
+    files_by_name = {}
+    for dirpath, dirnames, filenames in os.walk(ROOT):
+        dirnames[:] = [d for d in dirnames if not d.startswith(".") and d not in ("public", "node_modules")]
+        for f in filenames:
+            files_by_name.setdefault(f, os.path.join(dirpath, f))
     for n in out_nodes:
         for name in re.findall(r'src="assets/([^"]+)"', n["html"]):
-            src = os.path.join(ROOT, "assets", html.unescape(name))
-            if os.path.exists(src):
+            src = files_by_name.get(html.unescape(name))
+            if src:
                 shutil.copy(src, os.path.join(OUT, "assets", html.unescape(name)))
     with open(os.path.join(OUT, "data.json"), "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False)

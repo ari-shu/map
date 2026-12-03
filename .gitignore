@@ -6,3 +6,4 @@ public/
 .quartz/
 node_modules/
 private/
+.obsidian/
