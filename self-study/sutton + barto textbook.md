@@ -10,3 +10,7 @@ goals = improve mathematical intuitions for RL; work through tablular and approx
 
 **Ch 1: The Reinforcement Learning Problem**
 
+![[Screenshot 2026-12-04 at 12.04.48 AM.png]]
+
+Hmm! Thinking about Dewey's critique of James' reasoning arc ...
+What would the analogy to human cognition be under a Deweyan view?
