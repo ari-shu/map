@@ -6,4 +6,7 @@ I disagree with their characterization of science as moving from the self to the
 
 I insist we do not stand apart from the world as neutral observers "hanging from the edge of a cliff" and then go and take our ideas to the community and then the world. But maybe these great men really do see themselves as individuals.
 
+
+Also is art really so incompressible? Yes I do think so but why? Is this like Sontag's dismissal of interpretation? By interpreting (drawing analogy, etc) we attempt to compress or reformulate the work in some way tht strips it of its aesthetic quality, to make it fit some narrative?
+
 4 december 2026
